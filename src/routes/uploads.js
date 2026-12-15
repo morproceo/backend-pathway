@@ -1056,21 +1056,16 @@ function generateDriverContractPDF(data) {
       doc.moveDown(0.5);
       doc.font('Helvetica-Bold').text('1. Per-Mile Compensation');
       doc.font('Helvetica');
-      doc.text('  \u2022  $0.60 per mile for Dry Van loads');
-      doc.text('  \u2022  $0.60 per mile for Reefer loads');
-      doc.text('  \u2022  $0.60 per mile for Flatbed loads');
-      doc.moveDown(0.3);
-      doc.text('After a continuous period of three (3) months of active service, the per-mile rate for loaded miles may be increased from $0.60 to $0.65, at the sole discretion of Pathway Transportation. This increase will be based on a performance evaluation considering, but not limited to:', { align: 'justify' });
-      doc.text('  \u2022  Punctuality and on-time performance');
-      doc.text('  \u2022  Successful completion of assigned loads');
-      doc.text('  \u2022  Demonstrated experience and professionalism');
+      doc.text('The per-mile rate for loaded miles on Dry Van, Reefer and Flatbed loads shall be determined based on the Contractor\'s verified experience as follows:', { align: 'justify' });
+      doc.text('  \u2022  $0.70 per mile starting rate');
+      doc.text('  \u2022  $0.75 per mile for Contractors with five (5) or more years of experience');
       doc.moveDown(0.5);
 
       checkPageBreak(200);
       doc.font('Helvetica-Bold').text('2. Percentage-Based Compensation');
       doc.font('Helvetica');
       doc.text('As an alternative to per-mile compensation, the Contractor may elect to be compensated based on a percentage of the gross revenue of each load. The applicable percentage shall be determined based on the Contractor\'s verified experience as follows:', { align: 'justify' });
-      doc.text('  \u2022  Twenty-Seven Percent (27%) of the gross revenue per load for Contractors with two (2) or more years of experience');
+      doc.text('  \u2022  Twenty-Seven Percent (27%) of the gross revenue per load starting rate');
       doc.text('  \u2022  Thirty Percent (30%) of the gross revenue per load for Contractors with five (5) or more years of experience');
       doc.moveDown(0.3);
       doc.text('Pathway Transportation reserves the right to determine eligibility for any rate adjustment based on overall performance, experience, and operational standards.', { align: 'justify' });
@@ -1084,7 +1079,7 @@ function generateDriverContractPDF(data) {
 
       // ===== SECTION 5 =====
       renderSection('5', 'Deadhead Miles',
-        'In the event the Contractor elects compensation based on mileage, empty (deadhead) miles shall be compensated at fifty percent (50%) of the base per-mile rate. For example, if the base rate is $0.60 per mile, empty miles shall be paid at $0.30 per mile. Pathway Transportation reserves the right to determine eligibility for any rate adjustment based on overall performance and operational standards.',
+        'In the event the Contractor elects compensation based on mileage, empty (deadhead) miles shall be compensated at fifty percent (50%) of the base per-mile rate. For example, if the base rate is $0.70 per mile, empty miles shall be paid at $0.35 per mile. Pathway Transportation reserves the right to determine eligibility for any rate adjustment based on overall performance and operational standards.',
         '5');
 
       // ===== SECTION 6 =====
